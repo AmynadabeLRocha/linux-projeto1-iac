@@ -49,5 +49,3 @@ Projeto educacional: todos os usuários usam a senha padrão `Senha123`. Em prod
 ## Autor
 
 **Amynadabe L. Rocha** — [@AmynadabeLRocha](https://github.com/AmynadabeLRocha)
-
-**Amynadabe L. Rocha** — [@AmynadabeLRocha](https://github.com/AmynadabeLRocha)
